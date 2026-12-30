@@ -1,5 +1,7 @@
 {
-  "files": {},
+  "files": {
+    ".bindery/eleventy-reader.tgz": "3a27526b9407d9e34e1ff47cd92e956ecfdeb2c27faffb30f3b4eb03e7fa16f0"
+  },
   "scripts": {
     "book:assets": "npm run update:vendor --if-present",
     "book:build": "npm run book:assets && npm run build",

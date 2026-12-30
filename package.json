@@ -19,7 +19,11 @@
     "generate:pdf": "node scripts/generate-pdf-parallel.js",
     "update:vendor": "npm run update:mathjax && npm run update:minisearch",
     "update:mathjax": "rm -rf assets/js/mathjax && mkdir -p assets/js/mathjax/fonts/mathjax-newcm-font && cp node_modules/mathjax/tex-chtml.js assets/js/mathjax/ && cp -r node_modules/mathjax/ui node_modules/mathjax/a11y node_modules/mathjax/sre node_modules/mathjax/input assets/js/mathjax/ && cp node_modules/@mathjax/mathjax-newcm-font/chtml.js assets/js/mathjax/fonts/mathjax-newcm-font/ && cp -r node_modules/@mathjax/mathjax-newcm-font/chtml assets/js/mathjax/fonts/mathjax-newcm-font/",
-    "update:minisearch": "rm -rf assets/js/vendor && mkdir -p assets/js/vendor && cp node_modules/minisearch/dist/es/index.js assets/js/vendor/minisearch.js"
+    "update:minisearch": "rm -rf assets/js/vendor && mkdir -p assets/js/vendor && cp node_modules/minisearch/dist/es/index.js assets/js/vendor/minisearch.js",
+    "book:assets": "npm run update:vendor --if-present",
+    "book:build": "npm run book:assets && npm run build",
+    "book:check": "npm run book:build && npm run verify",
+    "book:serve": "npm run book:assets && npm run serve"
   },
   "license": "CC-BY-SA-4.0",
   "devDependencies": {

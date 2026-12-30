@@ -6,3 +6,5 @@ assets
 _site
 pdf-output
 README.md
+
+.bindery

@@ -24,7 +24,9 @@
     "book:serve": "npm run book:assets && npm run serve",
     "book:verify": "npm run verify && node scripts/verify-site.mjs",
     "update:mathjax": "node node_modules/@quadriviumpress/eleventy-tools/vendor.js tex",
-    "update:minisearch": "node node_modules/@quadriviumpress/eleventy-tools/vendor.js minisearch"
+    "update:minisearch": "node node_modules/@quadriviumpress/eleventy-tools/vendor.js minisearch",
+    "book:pdf": "node node_modules/@quadriviumpress/eleventy-tools/pdf.js classicalMechanics",
+    "book:release": "npm run book:check && npm run book:pdf && npm run book:check && node node_modules/@quadriviumpress/eleventy-tools/pdf.js classicalMechanics --verify"
   },
   "license": "CC-BY-SA-4.0",
   "devDependencies": {

@@ -8,6 +8,7 @@ import path from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { glob } from 'glob';
 import * as cheerio from 'cheerio';
+import { book } from '@quadriviumpress/eleventy-tools/book.js';
 import { parseBook } from '../lib/parse/book.js';
 import { buildModel } from '../lib/model/numbering.js';
 import { collectBookAssets } from '../lib/figures.js';
@@ -15,7 +16,7 @@ import { checkMath, reportMath } from './check-math.js';
 
 const root = path.dirname(path.dirname(fileURLToPath(import.meta.url)));
 const siteDir = path.join(root, '_site');
-const PREFIX = process.env.VERCEL ? '' : '/classicalMechanics';
+const PREFIX = book.pathPrefix.replace(/\/+$/, '');
 
 let failures = 0;
 let checks = 0;

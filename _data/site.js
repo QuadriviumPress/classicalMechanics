@@ -1,4 +1,6 @@
 // site.js — site metadata for Nunjucks templates.
+import { book } from '@quadriviumpress/eleventy-tools/book.js';
+
 export default {
   title: 'Essentials of Classical Mechanics',
   tagline: 'An Open Textbook (Ryan D. Martin)',
@@ -7,9 +9,14 @@ export default {
     'mechanics from generalized coordinates and the calculus of variations ' +
     'through virtual work, the Lagrangian and Hamiltonian formalisms, ' +
     'conservation laws, canonical transformations and continuous media.',
+  keywords:
+    'Classical Mechanics, Lagrangian, Hamiltonian, Physics, Open Textbook, Ryan D. Martin',
+  themeColor: '#1F4E5F',
   author: 'Ryan D. Martin',
-  url: 'https://quadriviumpress.github.io',
-  baseUrl: 'https://quadriviumpress.github.io/classicalMechanics',
-  repositoryUrl: 'https://github.com/QuadriviumPress/classicalMechanics',
+  url: book.origin,
+  baseUrl: book.baseUrl,
+  repositoryUrl: book.repositoryUrl,
   sourceUrl: 'https://github.com/OSTP/ClassicalMechanics',
+  licenseUrl: 'https://creativecommons.org/licenses/by-sa/4.0/',
+  licenseLabel: 'Creative Commons Attribution-ShareAlike 4.0 International',
 };

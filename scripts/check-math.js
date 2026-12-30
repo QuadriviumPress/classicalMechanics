@@ -4,7 +4,7 @@
  * check-math.js — prove the built HTML renders, rather than leaks, its LaTeX.
  *
  * The book preamble defines macros that are idiosyncratic to the author
- * (\die, \lagd). LaTeX knows them; MathJax
+ * (\ddx, \dydx, \Crossprod, \bigsum, \seq, ...). LaTeX knows them; MathJax
  * only knows what assets/js/math-config.js hands it. A macro missing from that
  * config is not a build error — MathJax's `noundefined` package prints the
  * control sequence in red and the reader sees raw LaTeX. Nothing else in the

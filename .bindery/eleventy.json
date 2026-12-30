@@ -1,7 +1,8 @@
 {
   "files": {
-    ".bindery/README.md": "0f50e655d78ea987c23ecdcd79d5327b5867e5e7ec439b54b73d26d26e5e3e78",
+    ".bindery/README.md": "7dcad59642582d73782e9fabec568ae0efdbf77765c9ff041df6fb71b61dd038",
     ".bindery/check.mjs": "b13522686632fe653f6bd7955375925183cd81a3b3965d34b1a99f44aff4e1a7",
+    ".bindery/clean.mjs": "e57db70e18de579b8a7eaad261e0f2fc145ef64020fb7d626739cb9d6e0de6d2",
     ".bindery/eleventy-reader.tgz": "22a775e6ff26be56cc875f0f07dd8d96a0370f6e9fcad949bd362455fb06dab5",
     ".bindery/eleventy-tools.tgz": "e930a513c7083048e4c6654d5b642d3a118ed5454a4c9d285f6e33acae0b4973",
     ".github/actions/eleventy-setup/action.yml": "5344f3235dcc2dd04fff7713278cb1a9d2e09038e1dd630ce66e9837574f31f6",
@@ -20,6 +21,7 @@
     "book:audit": "node .bindery/check.mjs",
     "book:build": "npm run book:assets && npm run build",
     "book:check": "npm run book:audit && npm run book:build && npm run book:verify",
+    "book:clean": "node .bindery/clean.mjs",
     "book:pdf": "node node_modules/@quadriviumpress/eleventy-tools/pdf.js classicalMechanics",
     "book:release": "npm run book:check && npm run book:pdf && npm run book:check && node node_modules/@quadriviumpress/eleventy-tools/pdf.js classicalMechanics --verify",
     "book:serve": "npm run book:assets && npm run serve",

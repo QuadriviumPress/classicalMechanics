@@ -7,6 +7,7 @@ Use Node 26 and npm 11. Run these commands from the book root.
 
 1. Install dependencies with `npm ci`.
 
+- `npm run book:clean` removes ignored build outputs with Git. Preview with `npm run book:clean -- --dry-run`.
 - `npm run book:serve` starts the development server on port 4000.
 - `npm run book:check` prepares assets, builds HTML and search, and verifies the site.
 - `npm run book:release` prepares the final Pages artifact in `_site`.

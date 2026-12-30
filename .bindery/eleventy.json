@@ -1,11 +1,16 @@
 {
   "files": {
-    ".bindery/eleventy-reader.tgz": "3a27526b9407d9e34e1ff47cd92e956ecfdeb2c27faffb30f3b4eb03e7fa16f0"
+    ".bindery/eleventy-reader.tgz": "3a27526b9407d9e34e1ff47cd92e956ecfdeb2c27faffb30f3b4eb03e7fa16f0",
+    ".bindery/eleventy-tools.tgz": "9983454f4b1e8921e933298100e5ffe883ccf8e8cad7ec56dfda43d7308df080",
+    "scripts/verify-site.mjs": "12821ca2ad56eedfab6343ef9dbd0eb2947f5ea8a39411b9e97f5f030d67823b"
   },
   "scripts": {
     "book:assets": "npm run update:vendor --if-present",
     "book:build": "npm run book:assets && npm run build",
-    "book:check": "npm run book:build && npm run verify",
-    "book:serve": "npm run book:assets && npm run serve"
+    "book:check": "npm run book:build && npm run book:verify",
+    "book:serve": "npm run book:assets && npm run serve",
+    "book:verify": "npm run verify && node scripts/verify-site.mjs",
+    "update:mathjax": "node node_modules/@quadriviumpress/eleventy-tools/vendor.js tex",
+    "update:minisearch": "node node_modules/@quadriviumpress/eleventy-tools/vendor.js minisearch"
   }
 }
